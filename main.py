@@ -16,7 +16,7 @@ import os
 import sys
 from pathlib import Path
 
-ENTRY = "Calendar"
+ENTRY = "Circlingback"
 
 
 def output_dir() -> Path:
